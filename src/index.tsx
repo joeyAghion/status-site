@@ -1,0 +1,11 @@
+import { Hono } from 'hono';
+import type { Env } from './types';
+import { publicRoutes } from './routes/public';
+import { adminRoutes } from './routes/admin';
+
+const app = new Hono<{ Bindings: Env }>();
+
+app.route('/', publicRoutes);
+app.route('/admin', adminRoutes);
+
+export default app;

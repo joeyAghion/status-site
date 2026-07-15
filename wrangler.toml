@@ -1,0 +1,10 @@
+name = "status-site"
+main = "src/index.tsx"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "status_site"
+database_id = "dc80c771-38c1-45d0-91d2-7d55467394d7"
+migrations_dir = "migrations"
